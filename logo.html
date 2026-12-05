@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foreway Logo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, a little personal: why the mark looks the way it does
+   IDEA a brand sheet set in the tule fog world of the main site
+   PICTURE the large symbol with numbered markers that light up as each meaning scrolls past
+   COLOUR mist #E7EDF2, logo navy #14304A, logo amber #E8A317, white
+   TYPE Manrope throughout
+   LAYOUT sticky symbol left, meanings right; then colours and versions; phone stacks */
+:root{--mist:#E7EDF2;--mist2:#D5DEE6;--navy:#14304A;--amber:#E8A317;--amb-ink:#8A5A00;--ink:#14304A;--soft:#4F6275;--glass:rgba(255,255,255,.5);--gl:rgba(255,255,255,.75)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--mist)}
+body{margin:0;background:linear-gradient(var(--mist),var(--mist2) 60%,var(--mist));color:var(--ink);font:17px/1.6 Manrope,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.03em;text-wrap:balance;font-weight:800}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
+.glass{background:var(--glass);border:1px solid var(--gl);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border-radius:24px}
+.kicker{font-size:15px;font-weight:700;color:var(--amb-ink);margin-bottom:16px}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.rv-on .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv-on .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv-on .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:14px;z-index:20;padding-inline:max(5vw,16px);margin-top:14px}
+.nav .in{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 12px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--gl);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.nav .logo img{height:28px;width:auto}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;padding:9px 14px;border-radius:999px;color:var(--soft);text-decoration:none;font-size:15px;font-weight:600}
+.links a:hover,.links a.act{background:rgba(20,48,74,.08);color:var(--navy)}
+@media(max-width:560px){.nav .in{flex-wrap:wrap;border-radius:22px}.links{margin-left:0;width:100%}}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a class="logo" href="index.html" aria-label="Foreway home"><img src="logo.png" alt="Foreway" width="480" height="109"></a>
+    <div class="links"><a href="index.html">Home</a><a href="team.html">Team</a><a href="logo.html" class="act" aria-current="page">Our logo</a><a href="index.html#contact">Contact</a></div>
+  </div>
+</nav>
+
+<style>
+.top{padding-block:clamp(56px,8vw,110px) clamp(24px,3vw,40px)}
+.top h1{font-size:clamp(42px,6.6vw,84px);letter-spacing:-.045em;max-width:14ch}
+.w{display:inline-block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*80ms)}
+@keyframes rise{from{opacity:0;transform:translateY(36px);filter:blur(8px)}}
+.top .lead{font-size:20px;color:var(--soft);max-width:54ch;margin-top:20px;animation:rise 1s .45s both}
+</style>
+<header class="wrap top">
+  <p class="kicker">Our logo</p>
+  <h1 id="h1">A person at the centre of every road.</h1>
+  <p class="lead">Our logo puts a person at the centre because Foreway is about protecting people, not simply installing technology.</p>
+</header>
+
+<style>
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:start;padding-bottom:clamp(40px,6vw,80px)}
+.mark{position:sticky;top:110px;padding:clamp(28px,4vw,56px);display:grid;place-items:center}
+.mbox{position:relative;width:min(380px,100%)}
+.mbox img{width:100%;height:auto;transition:transform .6s}
+.pin{position:absolute;left:var(--x);top:var(--y);width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:800;background:#fff;color:var(--navy);border:2px solid var(--navy);opacity:.35;transform:scale(.8);transition:opacity .4s,transform .4s,background .4s,color .4s,border-color .4s}
+.pin.act{opacity:1;transform:scale(1.15);background:var(--amber);border-color:var(--amber);color:#2A1D00}
+.pin.act::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--amber);animation:ping 1.6s ease-out infinite}
+@keyframes ping{from{opacity:.9;transform:scale(.8)}to{opacity:0;transform:scale(1.6)}}
+.means{list-style:none;margin:0;padding:0}
+.mean{min-height:52vh;display:flex;flex-direction:column;justify-content:center;padding-left:26px;border-left:3px solid rgba(20,48,74,.12);transition:border-color .4s}
+.mean .n{font-size:15px;font-weight:700;color:#8295A7;transition:color .4s}
+.mean h2{font-size:clamp(26px,2.8vw,36px);margin-top:6px;color:#8295A7;transition:color .4s}
+.mean p{color:#8295A7;margin-top:12px;max-width:40ch;transition:color .4s}
+.mean.act{border-color:var(--amber)}
+.mean.act .n{color:var(--amb-ink)}
+.mean.act h2{color:var(--navy)}
+.mean.act p{color:var(--soft)}
+@media(max-width:860px){.ex{grid-template-columns:minmax(0,1fr);gap:0}.mark{top:76px;z-index:2;padding:18px}.mbox{width:min(200px,60vw)}.mean{min-height:36vh;padding:28px 0 28px 18px}.mean:first-child{margin-top:24px}}
+</style>
+<section class="wrap ex">
+  <div class="mark glass">
+    <div class="mbox" id="mbox">
+      <img src="symbol-lg.png" alt="Foreway symbol: an amber circle under a navy roof, held between two navy curves" width="640" height="683">
+    </div>
+  </div>
+  <ol class="means" id="means">
+    <li class="mean act" data-x="50%" data-y="36%"><span class="n">1. The amber circle</span><h2>The person behind every journey.</h2><p>Amber also connects the logo to our roadside warning lights, the same colour drivers see in fog.</p></li>
+    <li class="mean" data-x="30%" data-y="82%"><span class="n">2. The navy curves</span><h2>A road leading forward.</h2><p>Navy expresses dependability, the quality a safety system has to earn every day.</p></li>
+    <li class="mean" data-x="76%" data-y="42%"><span class="n">3. Two hands</span><h2>Care, support and protection.</h2><p>The same curves also look like two hands raised around the person.</p></li>
+    <li class="mean" data-x="50%" data-y="70%"><span class="n">4. The white space</span><h2>Clarity, and a chance to respond.</h2><p>The open space between the curves stands for drivers seeing the hazard in time to act.</p></li>
+    <li class="mean" data-x="50%" data-y="12%"><span class="n">5. The roof</span><h2>Home, and the people waiting there.</h2><p>It connects the logo to our vision: a future where every road leads safely home.</p></li>
+  </ol>
+</section>
+
+<style>
+.band{padding-block:clamp(48px,7vw,96px)}
+.band h2{font-size:clamp(30px,4vw,48px);max-width:18ch}
+.sw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.chip{border-radius:24px;overflow:hidden;border:1px solid var(--gl);transition:transform .3s}
+.chip:hover{transform:translateY(-6px)}
+.chip .c{height:140px}
+.chip .t{padding:16px 18px;background:rgba(255,255,255,.75)}
+.chip b{display:block;font-size:18px}
+.chip span{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.vers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.ver{padding:24px;display:flex;flex-direction:column;gap:14px}
+.ver .im{background:#fff;border-radius:16px;height:200px;display:grid;place-items:center;padding:22px}
+.ver img{max-height:150px;width:auto;object-fit:contain}
+.ver p{font-size:15px;color:var(--soft)}
+.ver b{color:var(--navy)}
+.quote{text-align:center;padding:clamp(40px,6vw,72px) clamp(20px,4vw,48px)}
+.quote p.v{font-size:15px;font-weight:700;color:var(--amb-ink)}
+.quote h2{font-size:clamp(34px,5vw,64px);max-width:16ch;margin:12px auto 0}
+.quote .s{margin-top:18px;color:var(--soft);font-size:18px}
+@media(max-width:760px){.sw,.vers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap band">
+  <p class="kicker rv">Colours</p>
+  <h2 class="rv" style="--d:.05s">Two colours, two promises.</h2>
+  <div class="sw">
+    <div class="chip rv"><div class="c" style="background:#14304A"></div><div class="t"><b>Navy</b><span>#14304A, dependability</span></div></div>
+    <div class="chip rv" style="--d:.1s"><div class="c" style="background:#E8A317"></div><div class="t"><b>Amber</b><span>#E8A317, warning lights and people</span></div></div>
+    <div class="chip rv" style="--d:.2s"><div class="c" style="background:#FFFFFF"></div><div class="t"><b>White</b><span>#FFFFFF, clarity and space</span></div></div>
+  </div>
+</section>
+
+<section class="wrap band" style="padding-top:0">
+  <p class="kicker rv">Versions</p>
+  <h2 class="rv" style="--d:.05s">One mark, three layouts.</h2>
+  <div class="vers">
+    <div class="ver glass rv"><div class="im"><img src="logo.png" alt="Horizontal Foreway logo" width="480" height="109"></div><p><b>Horizontal.</b> For website headers, slides and documents.</p></div>
+    <div class="ver glass rv" style="--d:.1s"><div class="im"><img src="stacked.png" alt="Stacked Foreway logo" width="420" height="416"></div><p><b>Stacked.</b> For posters, title slides and square spaces.</p></div>
+    <div class="ver glass rv" style="--d:.2s"><div class="im"><img src="symbol.png" alt="Foreway symbol alone" width="360" height="384"></div><p><b>Symbol.</b> For app icons, stickers and small sizes.</p></div>
+  </div>
+</section>
+
+<section class="wrap band" style="padding-top:0">
+  <div class="quote glass rv">
+    <p class="v">Our vision</p>
+    <h2>A future where every road leads safely home.</h2>
+    <p class="s">That is why our slogan is: Every journey deserves a safer ending.</p>
+  </div>
+</section>
+
+<style>
+.foot{padding:40px max(5vw,16px);background:var(--navy);color:#C9D6E2}
+.foot .in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:14px}
+.foot a{color:#fff;font-weight:700}
+</style>
+<footer class="foot">
+  <div class="in"><span>© 2026 Foreway. Every journey deserves a safer ending.</span><span><a href="index.html">Back to the main site</a></span></div>
+</footer>
+
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* headline words rise in one by one */
+  const h1 = document.getElementById('h1');
+  h1.innerHTML = h1.textContent.split(' ').map((w, i) => `<span class="w" style="--i:${i}">${w}</span>`).join(' ');
+
+  /* numbered pins on the symbol, one per meaning */
+  const items = [...document.querySelectorAll('.mean')];
+  const mbox = document.getElementById('mbox');
+  items.forEach((it, i) => {
+    const pin = document.createElement('span');
+    pin.className = 'pin' + (i === 0 ? ' act' : '');
+    pin.textContent = i + 1;
+    pin.style.setProperty('--x', it.dataset.x);
+    pin.style.setProperty('--y', it.dataset.y);
+    pin.setAttribute('aria-hidden', 'true');
+    mbox.appendChild(pin);
+  });
+  const pins = [...mbox.querySelectorAll('.pin')];
+  const setActive = k => {
+    items.forEach((it, i) => it.classList.toggle('act', i === k));
+    pins.forEach((p, i) => p.classList.toggle('act', i === k));
+  };
+
+  /* the meaning closest to the reading line becomes active */
+  let ticking = false;
+  const onScroll = () => {
+    ticking = false;
+    const ref = innerHeight * (innerWidth < 860 ? .75 : .55);
+    let best = 0, bestD = Infinity;
+    items.forEach((it, i) => { const r = it.getBoundingClientRect(); const d = Math.abs(r.top + r.height / 2 - ref); if (d < bestD) { bestD = d; best = i; } });
+    if (!items[best].classList.contains('act')) setActive(best);
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  onScroll();
+
+  /* reveal on scroll */
+  if ('IntersectionObserver' in window && !reduce) {
+    document.documentElement.classList.add('rv-on');
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } }), { threshold: .12 });
+    document.querySelectorAll('.rv').forEach(el => obs.observe(el));
+  }
+}
+</script>
+</body>
+</html>

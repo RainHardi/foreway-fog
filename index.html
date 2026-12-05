@@ -59,7 +59,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
   <div class="in">
     <a class="logo" href="#top" aria-label="Foreway home"><img src="logo.png" alt="Foreway" width="480" height="109"></a>
     <div class="links">
-      <a href="#morning">The morning</a><a href="#pattern">The pattern</a><a href="#how">How it works</a><a href="#system">System</a><a href="#pilot">Pilot</a><a href="#pricing">Pricing</a><a href="#next">Next steps</a><a href="#team">Team</a>
+      <a href="#morning">The morning</a><a href="#pattern">The pattern</a><a href="#how">How it works</a><a href="#system">System</a><a href="#pilot">Pilot</a><a href="#pricing">Pricing</a><a href="#next">Next steps</a><a href="team.html">Team</a><a href="logo.html">Our logo</a>
     </div>
     <a class="btn b1" href="#contact">Pilot with us</a>
   </div>
@@ -430,6 +430,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 .team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:56px}
 .m{padding:24px;transition:transform .3s,border-color .3s}
 .m:hover{transform:translateY(-6px);border-color:var(--amber)}
+.tz{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
 .m .d{font-size:13px;color:var(--soft)}
 .m h3{margin-top:8px;font-size:22px;font-weight:800;letter-spacing:-.02em}
 .m .r{font-weight:700;color:var(--amb-ink);font-size:15px}
@@ -438,11 +439,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
 @media(max-width:560px){.team{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band tm" id="team">
-  <div class="wrap">
-    <p class="kicker rv">The people behind it</p>
-    <h2 class="rv" style="--d:.05s">Eight roles, four departments.</h2>
-    <p class="lead rv" style="--d:.1s">We build the software and integrate the system. Specialist contractors handle installation, and legal and insurance advice comes from outside.</p>
-    <div class="team" id="teamGrid"></div>
+  <div class="wrap tz">
+    <div>
+      <p class="kicker rv">The people behind it</p>
+      <h2 class="rv" style="--d:.05s">Eight people, four departments.</h2>
+      <p class="lead rv" style="--d:.1s">Meet the team building Foreway, from control software to road authority partnerships.</p>
+    </div>
+    <a class="btn b1 rv" style="--d:.15s" href="team.html">Meet the team</a>
   </div>
 </section>
 
@@ -470,10 +473,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
       <p class="lead rv" style="--d:.1s">We are looking for a road authority to pilot Foreway on a fog-prone corridor. Our vision is a future where every road leads safely home.</p>
       <div class="cta rv" style="--d:.2s"><a class="btn b1" href="#pilot">Explore the pilot</a><a class="btn b2" href="#top">Back to top</a></div>
     </div>
-    <div class="brand glass rv" style="--d:.15s">
+    <a class="brand glass rv" style="--d:.15s;text-decoration:none" href="logo.html">
       <img class="sym" src="symbol.png" alt="Foreway symbol: a person under a roof, between two road curves" width="360" height="384">
-      <p><b>The logo.</b> The amber circle is the person behind every journey, in the colour of our warning lights. The navy curves form a road and two hands offering support. The roof stands for home.</p>
-    </div>
+      <p><b>The logo.</b> The amber circle is the person behind every journey, in the colour of our warning lights. The navy curves form a road and two hands offering support. The roof stands for home. <span style="font-weight:700;white-space:nowrap">Read about our logo →</span></p>
+    </a>
   </div>
   <div class="legal"><span>© 2026 Foreway</span><span>Crash figures: FHWA, CHP and news reports cited in our business plan. Prices are planning estimates.</span></div>
 </footer>
@@ -623,19 +626,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
   document.getElementById('tlList').innerHTML = phases.map(p =>
     `<li><b class="nw">Months ${p.m[0]}–${p.m[1]}</b><div><strong>${p.n}</strong><br><span style="color:var(--soft)">${p.d}</span></div></li>`).join('');
 
-  /* ---------- Team (roles only) ---------- */
-  const team = [
-    ['Management and Finance', 'Pathfinder', 'Project lead', 'Sets direction, coordinates the team and manages agency relationships and milestones.'],
-    ['Management and Finance', 'Chief of Fortune', 'Finance lead', 'Budgets, pricing, cash-flow forecasts and funding applications.'],
-    ['Engineering', 'Architect of Signals', 'Systems and hardware lead', 'Integrates radar, visibility inputs, controllers, lamps, power and communications.'],
-    ['Engineering', 'Logic Architect', 'Software and validation lead', 'Control logic, warning-zone selection, fault handling, simulator and testing.'],
-    ['Operations', 'Market Navigator', 'U.S. procurement lead', 'Supplier quotes, purchasing, lead times and U.S. business setup.'],
-    ['Operations', 'Roadmaster', 'Deployment and maintenance lead', 'Site assessments, installation contractors, commissioning and service.'],
-    ['Business Development', 'Bridgebuilder', 'Partnerships lead', 'Approaches road authorities and ITS contractors and develops pilots.'],
-    ['Business Development', 'Voice of Foreway', 'Marketing and communications lead', 'Website, presentations, demonstrations and exhibitions.']
-  ];
-  document.getElementById('teamGrid').innerHTML = team.map((t, k) =>
-    `<div class="m glass rv" style="--d:${(k % 4) * .08}s"><p class="d">${t[0]}</p><h3>${t[1]}</h3><p class="r">${t[2]}</p><p>${t[3]}</p></div>`).join('');
   document.getElementById('footLamps').innerHTML = Array.from({ length: 9 }, (_, k) => `<i style="--k:${k}"></i>`).join('');
 
   // observe every reveal element (including the ones made above)
@@ -644,7 +634,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
   /* ---------- One scroll handler: progress, nav, hero parallax, story step, lamp wave ---------- */
   const prog = document.getElementById('prog'), nav = document.getElementById('nav');
   const mist1 = document.getElementById('mist1'), mist2 = document.getElementById('mist2');
-  const navLinks = [...document.querySelectorAll('.links a')];
+  const navLinks = [...document.querySelectorAll('.links a[href^="#"]')];
   const sections = navLinks.map(a => document.querySelector(a.getAttribute('href')));
   let ticking = false;
   const onScroll = () => {

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foreway Team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm and plain: the people behind the project
+   IDEA crew cards in the same tule fog world as the main site
+   PICTURE four department bands, each with two frosted member cards
+   COLOUR mist #E7EDF2, logo navy #14304A, logo amber #E8A317
+   TYPE Manrope throughout
+   LAYOUT department label left, two cards right; phone stacks everything */
+:root{--mist:#E7EDF2;--mist2:#D5DEE6;--navy:#14304A;--amber:#E8A317;--amb-ink:#8A5A00;--ink:#14304A;--soft:#4F6275;--glass:rgba(255,255,255,.5);--gl:rgba(255,255,255,.75)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--mist)}
+body{margin:0;background:linear-gradient(var(--mist),var(--mist2));color:var(--ink);font:17px/1.6 Manrope,"Segoe UI",Arial,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.03em;text-wrap:balance;font-weight:800}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,16px)}
+.glass{background:var(--glass);border:1px solid var(--gl);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border-radius:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--navy);color:#fff}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.rv-on .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv-on .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv-on .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:14px;z-index:20;padding-inline:max(5vw,16px);margin-top:14px}
+.nav .in{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 12px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--gl);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.nav .logo img{height:28px;width:auto}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;padding:9px 14px;border-radius:999px;color:var(--soft);text-decoration:none;font-size:15px;font-weight:600}
+.links a:hover,.links a.act{background:rgba(20,48,74,.08);color:var(--navy)}
+@media(max-width:560px){.nav .in{flex-wrap:wrap;border-radius:22px}.links{margin-left:0;width:100%}}
+</style>
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a class="logo" href="index.html" aria-label="Foreway home"><img src="logo.png" alt="Foreway" width="480" height="109"></a>
+    <div class="links"><a href="index.html">Home</a><a href="team.html" class="act" aria-current="page">Team</a><a href="logo.html">Our logo</a><a href="index.html#contact">Contact</a></div>
+  </div>
+</nav>
+
+<style>
+.top{padding-block:clamp(56px,8vw,110px) clamp(24px,4vw,48px)}
+.kicker{font-size:15px;font-weight:700;color:var(--amb-ink);margin-bottom:16px}
+.top h1{font-size:clamp(42px,6.6vw,84px);letter-spacing:-.045em;max-width:13ch}
+.w{display:inline-block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*80ms)}
+@keyframes rise{from{opacity:0;transform:translateY(36px);filter:blur(8px)}}
+.top .lead{font-size:19px;color:var(--soft);max-width:56ch;margin-top:20px;animation:rise 1s .45s both}
+.counts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;animation:rise 1s .6s both}
+.counts span{padding:8px 16px;border-radius:999px;font-size:15px;font-weight:600}
+.counts b{color:var(--amb-ink)}
+</style>
+<header class="wrap top">
+  <p class="kicker">The people behind it</p>
+  <h1 id="h1">The team building Foreway.</h1>
+  <p class="lead">Eight people in four departments. We build the software and integrate the system. Specialist contractors handle installation, and legal and insurance advice comes from outside.</p>
+  <div class="counts"><span class="glass"><b>8</b> members</span><span class="glass"><b>4</b> departments</span><span class="glass"><b>1</b> mission</span></div>
+</header>
+
+<style>
+.depts{display:grid;gap:18px;padding-bottom:clamp(56px,8vw,110px)}
+.dept{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:18px 32px;padding:clamp(20px,3vw,32px);align-items:start}
+.dept .no{font-size:14px;font-weight:700;color:var(--amb-ink)}
+.dept h2{font-size:clamp(24px,2.6vw,32px);margin-top:6px}
+.dept .dl{color:var(--soft);font-size:15px;margin-top:10px;max-width:28ch}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mem{background:rgba(255,255,255,.72);border:1px solid var(--gl);border-radius:20px;padding:22px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.mem:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(20,48,74,.12);border-color:var(--amber)}
+.head{display:flex;align-items:center;gap:14px}
+.av{width:56px;height:56px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;background:var(--navy);position:relative}
+.av::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--amber);opacity:0;transform:scale(.85);transition:opacity .3s,transform .3s}
+.mem:hover .av::after{opacity:1;transform:none}
+.mem:nth-child(2) .av{background:var(--amber);color:#2A1D00}
+.mem h3{font-size:22px}
+.pos{font-size:15px;font-weight:700;color:var(--amb-ink)}
+.mem p.r{color:var(--soft);font-size:15px;margin-top:14px}
+@media(max-width:860px){.dept{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap depts" id="depts"></main>
+
+<style>
+.foot{padding:40px max(5vw,16px);background:var(--navy);color:#C9D6E2}
+.foot .in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;font-size:14px}
+.foot a{color:#fff;font-weight:700}
+</style>
+<footer class="foot">
+  <div class="in"><span>© 2026 Foreway. Every journey deserves a safer ending.</span><span><a href="index.html">Back to the main site</a></span></div>
+</footer>
+
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* headline words rise in one by one */
+  const h1 = document.getElementById('h1');
+  h1.innerHTML = h1.textContent.split(' ').map((w, i) => `<span class="w" style="--i:${i}">${w}</span>`).join(' ');
+
+  /* team data, grouped by department */
+  const depts = [
+    { name: 'Management and Finance', note: 'Direction, milestones, budgets and funding.', people: [
+      ['Nurmuhammad', 'Pathfinder', 'Set direction, coordinate the team, manage agency and university relationships, and oversee project milestones.'],
+      ['Paing Hein Htet', 'Chief of Fortune', 'Maintain budgets, pricing, cash-flow forecasts, financial records and funding applications.'] ] },
+    { name: 'Engineering and Product Development', note: 'The hardware, the software and the tests.', people: [
+      ['Bektur', 'Architect of Signals', 'Integrate TRUGRD radar, visibility inputs, controllers, lamps, power and communications; define technical requirements.'],
+      ['Andrey', 'Logic Architect', 'Develop control logic, warning-zone selection, fault handling and the simulator; coordinate testing and record results.'] ] },
+    { name: 'Operations and Supply Chain', note: 'Suppliers, installation and service.', people: [
+      ['Minsu', 'Market Navigator', 'Manage supplier quotations, purchasing, lead times and U.S. business setup coordination; work with external legal and insurance advisors.'],
+      ['Arlen', 'Roadmaster', 'Coordinate site assessments, installation contractors, commissioning, inspections, repairs and ongoing service.'] ] },
+    { name: 'Business Development and Marketing', note: 'Road authorities, pilots and the Foreway story.', people: [
+      ['Rashid', 'Bridgebuilder', 'Approach road authorities and ITS contractors, develop pilot opportunities, and manage proposals and customer relationships.'],
+      ['Abdulaziz', 'Voice of Foreway', 'Manage the website, presentations, demonstrations, exhibitions and customer-facing materials.'] ] }
+  ];
+  const initials = n => n.split(' ').map(p => p[0]).slice(0, 2).join('');
+  document.getElementById('depts').innerHTML = depts.map((d, i) => `
+    <section class="dept glass rv">
+      <div><p class="no">Department ${i + 1}</p><h2>${d.name}</h2><p class="dl">${d.note}</p></div>
+      <div class="pair">${d.people.map((p, k) => `
+        <article class="mem rv" style="--d:${.1 + k * .1}s">
+          <div class="head"><span class="av" aria-hidden="true">${initials(p[0])}</span><div><h3>${p[0]}</h3><p class="pos">${p[1]}</p></div></div>
+          <p class="r">${p[2]}</p>
+        </article>`).join('')}</div>
+    </section>`).join('');
+
+  /* reveal on scroll */
+  if ('IntersectionObserver' in window && !reduce) {
+    document.documentElement.classList.add('rv-on');
+    const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } }), { threshold: .12 });
+    document.querySelectorAll('.rv').forEach(el => obs.observe(el));
+  }
+}
+</script>
+</body>
+</html>
